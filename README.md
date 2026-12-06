@@ -1,6 +1,6 @@
 # Vocab Memorizer
 
-> WeCode Project Lab · Project 1
+> WeCode Coding Club Project 1
 
 A flashcard app for learning **Finnish and English** words. The learner sees a word, tries to remember its meaning, reveals it and marks it **EASY**, **MEDIUM** or **HARD**. Progress shows how many words are marked EASY.
 
