@@ -41,5 +41,6 @@ Coding starts after M1. See [docs/roadmap.md](docs/roadmap.md).
 - [docs/domain-model.md](docs/domain-model.md): our data model
 - [docs/adr/](docs/adr/README.md): important decisions and why we made them
 - [docs/roadmap.md](docs/roadmap.md): what comes next
+- [docs/slides/project-journey.pdf](docs/slides/project-journey.pdf): workshop slides, from idea to product
 
 Empty sections are filled in through our own Pull Requests.
