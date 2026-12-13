@@ -47,7 +47,7 @@ Coming soon: the setup issues M2-01 (web app) and M2-02 (API) add the commands h
 
 - [docs/requirements.md](docs/requirements.md): the problem, users, scope and rules
 - [docs/domain-model.md](docs/domain-model.md): our data model
-- [docs/ui-sketches.md](docs/ui-sketches.md): the screens
+- [docs/ui-sketches.md](docs/ui-sketches.md): the screens and the design (from the team draft)
 - [docs/architecture.md](docs/architecture.md): the parts of the app and the API
 - [docs/adr/](docs/adr/README.md): important decisions and why we made them
 - [docs/roadmap.md](docs/roadmap.md): what comes next
