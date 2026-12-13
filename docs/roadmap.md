@@ -19,8 +19,8 @@ Every part starts and the parts talk to each other. At the end, everyone can run
 | [M2-04](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/11) | Choose the storage: JSON file or SQLite (ADR-002) | database |
 | [M2-05](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/12) | Load the sample words into storage | database |
 | [M2-06](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/13) | API: list all words | backend |
-| [M2-07](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/14) | Mobile-first page layout | frontend |
-| [M2-08](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/15) | Show the words from the API | frontend |
+| [M2-07](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/14) | App frame and design tokens | frontend |
+| [M2-08](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/15) | Show the words on the Collection screen | frontend |
 
 ## M3 · Learn loop (next)
 
@@ -32,11 +32,11 @@ A learner can practise, rate words and see progress, and the ratings are kept. I
 | [M3-02](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/17) | Practice order rule with tests | backend |
 | [M3-03](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/18) | Reset command for ratings | database |
 | [M3-04](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/19) | API: practice list | backend |
-| [M3-05](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/20) | API: save a rating | backend |
+| [M3-05](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/20) | API: save and read ratings | backend |
 | [M3-06](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/21) | API: progress | backend |
-| [M3-07](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/22) | Practice card: show the word, reveal the meaning | frontend |
-| [M3-08](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/23) | Rating buttons and next card | frontend |
-| [M3-09](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/24) | Progress view | frontend |
+| [M3-07](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/22) | Start screen and practice card | frontend |
+| [M3-08](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/23) | Rating buttons and "No cards left" | frontend |
+| [M3-09](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/24) | Cards collection with progress | frontend |
 | [M3-10](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/25) | Work like an app (PWA): research and first step | frontend |
 | [M3-11](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/26) | Demo day | everyone |
 
