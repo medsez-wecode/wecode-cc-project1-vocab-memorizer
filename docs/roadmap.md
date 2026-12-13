@@ -1,30 +1,54 @@
 # Roadmap
 
-We keep only the **current** milestones as issues. Later milestones are opened when we get there.
+We open issues only for the next steps. Later milestones are opened when we get there.
 
-## M0 · Foundation (now)
+## Done
 
-We understand the problem and choose the platform and stack.
+- **M0 · Foundation:** the problem, the users, the first version and its rules, the platform and stack ([ADR-001](adr/ADR-001-platform-and-stack.md))
+- **M1 · Design:** the [domain model](domain-model.md), the [UI sketches](ui-sketches.md), the [20 sample words](../data/sample-words.csv) and this plan
 
-- M0-01 Choose the platform and stack (ADR-001)
-- M0-02 Write the problem statement and users
-- M0-03 Agree on the first version and its rules
+## M2 · Skeleton (now)
 
-## M1 · Design (now)
+Every part starts and the parts talk to each other. At the end, everyone can run the whole app and see the 20 words on the page.
 
-We design the data, the screens and the first coding steps. No code yet.
+| Code | Issue | Area |
+|---|---|---|
+| [M2-01](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/8) | Set up the web app | setup, frontend |
+| [M2-02](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/9) | Set up the API with a health check | setup, backend |
+| [M2-03](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/10) | Progress rule with tests | backend |
+| [M2-04](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/11) | Choose the storage: JSON file or SQLite (ADR-002) | database |
+| [M2-05](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/12) | Load the sample words into storage | database |
+| [M2-06](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/13) | API: list all words | backend |
+| [M2-07](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/14) | Mobile-first page layout | frontend |
+| [M2-08](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/15) | Show the words from the API | frontend |
 
-- M1-01 Draw the domain model
-- M1-02 Sketch the learner screens
-- M1-03 Prepare 20 sample words
-- M1-04 Plan the first coding milestone
+## M3 · Learn loop (next)
 
-## Later (not opened yet)
+A learner can practise, rate words and see progress, and the ratings are kept. It ends with the demo.
 
-- **First working version:** set up the app, show a card, reveal, rate, see progress, keep data after refresh. Its issues are planned in M1-04.
-- **Reliable learning:** language and level choice, review history, a real database.
-- **Beta:** both learning directions, real word lists (target 1,000 words per language), accessibility, user tests, release.
+| Code | Issue | Area |
+|---|---|---|
+| [M3-01](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/16) | Save and read ratings in storage | database |
+| [M3-02](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/17) | Practice order rule with tests | backend |
+| [M3-03](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/18) | Reset command for ratings | database |
+| [M3-04](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/19) | API: practice list | backend |
+| [M3-05](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/20) | API: save a rating | backend |
+| [M3-06](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/21) | API: progress | backend |
+| [M3-07](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/22) | Practice card: show the word, reveal the meaning | frontend |
+| [M3-08](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/23) | Rating buttons and next card | frontend |
+| [M3-09](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/24) | Progress view | frontend |
+| [M3-10](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/25) | Work like an app (PWA): research and first step | frontend |
+| [M3-11](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues/26) | Demo day | everyone |
+
+**When M3 is done, the first version is finished.**
+
+## Later (not planned now)
+
+- choose the language and the level; English → Finnish
+- rating history and a smarter order
+- more words, from a source whose licence allows reuse
+- online hosting, accounts, sync between devices
 
 ## Definition of Done
 
-The issue's **Done when** list is checked, someone else reviewed the PR, and it is merged to `main`.
+The issue's **Done when** list is checked, someone else reviewed the PR, it is merged to `main`, and you can explain your change.
