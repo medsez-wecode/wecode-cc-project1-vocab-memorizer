@@ -30,14 +30,15 @@ All answers are JSON. The web app calls `/api/...`; while we develop, Vite forwa
 |---|---|---|---|
 | `GET /api/health` | Is the API running? | `{ "ok": true }` | M2-02 |
 | `GET /api/words` | All words | a list of words | M2-06 |
-| `GET /api/practice` | The words to practise now, in order (BR07, BR08) | a list of words | M3-04 |
+| `GET /api/practice` | The next practice set: at most 10 words, in order (BR07, BR08) | a list of words | M3-04 |
 | `PUT /api/ratings/:wordId` | Save a rating. Body: `{ "difficulty": "EASY" }` | 204; 400 for a wrong value; 404 for an unknown word | M3-05 |
-| `GET /api/progress` | Progress (BR05, BR06) | `{ "easy": 3, "total": 20, "percent": 15 }` | M3-06 |
+| `GET /api/ratings` | All ratings | `[{ "wordId": "fi-001", "difficulty": "EASY" }]` | M3-05 |
+| `GET /api/progress` | Progress (BR05, BR06) and the count of each rating | `{ "easy": 3, "medium": 2, "hard": 1, "unseen": 14, "total": 20, "percent": 15 }` | M3-06 |
 
 A word looks like this:
 
 ```json
-{ "id": "fi-001", "language": "fi", "text": "kirja", "translation": "book", "level": "A1" }
+{ "id": "fi-001", "language": "fi", "text": "kirja", "translation": "book", "partOfSpeech": "noun", "level": "A1" }
 ```
 
 ## Where the rules live
