@@ -8,7 +8,7 @@ If we change our mind later, we keep the old ADR, mark it **Superseded** and lin
 
 ## How
 
-1. Copy [TEMPLATE.md](TEMPLATE.md) to `ADR-001-short-title.md`.
+1. Copy [TEMPLATE.md](TEMPLATE.md) to `ADR-00N-short-title.md`.
 2. Fill it in and open a PR. The team discusses it in the review.
 3. When merged, the status is **Accepted**.
 
@@ -16,6 +16,7 @@ If we change our mind later, we keep the old ADR, mark it **Superseded** and lin
 
 | ADR | Topic | Status |
 |---|---|---|
-| ADR-001 | Platform and technology stack | Open: issue **M0-01** |
+| [ADR-001](ADR-001-platform-and-stack.md) | Platform and technology stack | Accepted |
+| ADR-002 | Storage: JSON file or SQLite | Open: issue **M2-04** |
 
 > Good question for every ADR: *What would have to change for us to reconsider this decision?*
