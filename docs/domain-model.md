@@ -22,6 +22,7 @@ erDiagram
         string language "fi"
         string text "kirja"
         string translation "book"
+        string partOfSpeech "noun"
         string level "A1"
         string source "wecode-sample"
     }
@@ -34,7 +35,7 @@ erDiagram
 
 | Entity | Identity | Fields | Rules |
 |---|---|---|---|
-| **Word** | id (never changes) | language, text, translation, level, source | The text is not unique (BR01). |
+| **Word** | id (never changes) | language, text, translation, partOfSpeech, level, source | The text is not unique (BR01). |
 | **Rating** | wordId (one learner, so one rating per word) | difficulty, ratedAt | Only EASY, MEDIUM or HARD (BR02). Rating again replaces it (BR03, BR04). |
 
 ### Stored and calculated
