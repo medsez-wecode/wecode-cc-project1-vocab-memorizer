@@ -49,9 +49,10 @@ When the first working version runs (end of M3), two real learners try it: one l
 - Finnish → English only
 - the 20 sample words in [data/sample-words.csv](../data/sample-words.csv)
 - one learner, no login
-- practice: see a word, show the meaning, rate it EASY / MEDIUM / HARD, next word
-- a finish message when there is nothing left to practise
-- progress as text, for example "3 of 20 words are EASY (15%)"
+- practice in **sets of up to 10 words**: see a word, show the meaning, rate it HARD / MEDIUM / EASY, next word
+- a **No cards left** screen at the end of a set, with the counts of that set
+- progress as text, for example "3 of 20 words easy, 15 %"
+- a **cards collection**: every word with its rating
 - ratings are saved by the API and kept after a refresh and a restart
 - a mobile-first website that also works with a keyboard
 - it runs on our laptops; phones in the same Wi-Fi can open it
@@ -61,7 +62,8 @@ When the first working version runs (end of M3), two real learners try it: one l
 - login, accounts or several learners
 - sync between devices
 - other languages, or English → Finnish
-- choosing a level (A1–C2)
+- choosing a language or a level (A1–C2)
+- pronunciation, pictures and example sentences on the card
 - 1,000 words per language
 - rating history, smart repetition, reminders
 - a native app (we only research app-like use in M3-10)
@@ -69,7 +71,7 @@ When the first working version runs (end of M3), two real learners try it: one l
 
 ## 3. Business rules
 
-**What EASY means:** EASY = "I knew the meaning right away." MEDIUM = "I knew it, but I had to think." HARD = "I did not know it." It is the learner's own feeling, not a test result.
+**What EASY means:** EASY = "I knew the meaning right away." MEDIUM = "I knew it, but I had to think." HARD = "I did not know it." It is the learner's own feeling, not a test result. The buttons say: **HARD** Need more practice, **MEDIUM** Took a moment, **EASY** Knew it right away.
 
 | ID | Rule | Test example |
 |---|---|---|
@@ -79,8 +81,8 @@ When the first working version runs (end of M3), two real learners try it: one l
 | BR04 | Saving the same rating twice still gives one rating. | EASY twice → one rating |
 | BR05 | Progress = EASY words ÷ all words × 100, rounded to a whole number. | 3 of 10 → 30; 1 of 3 → 33; 10 of 10 → 100 |
 | BR06 | With no words, progress is 0. | 0 of 0 → 0 |
-| BR07 | The practice list has every word that is not EASY: unseen words first, then HARD, then MEDIUM. Inside each group the words keep the word list order. | kirja unseen, talo HARD, koira MEDIUM → kirja, talo, koira |
-| BR08 | When every word is EASY, the practice list is empty and the app shows a finish message. | 20 of 20 EASY → empty list |
+| BR07 | A practice set has at most 10 words that are not EASY: unseen words first, then HARD, then MEDIUM. Inside each group the words keep the word list order. | kirja unseen, talo HARD, koira MEDIUM → kirja, talo, koira; 20 unseen words → fi-001 … fi-010 |
+| BR08 | When every word is EASY, the practice set is empty and the app says that all words are EASY. | 20 of 20 EASY → empty set |
 | BR09 | Ratings are kept after a page refresh and after an API restart. | rate a word, restart the API → the rating is still there |
 
 ## 4. Open questions
