@@ -13,3 +13,7 @@ labels: []
 
 **Depends on:**
 **Read first:**
+
+## Be ready to explain
+1. 
+2. 
