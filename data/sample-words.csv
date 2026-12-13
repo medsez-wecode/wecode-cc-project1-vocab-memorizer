@@ -1,21 +1,21 @@
-id,language,text,translation,level,source
-fi-001,fi,kirja,book,A1,wecode-sample
-fi-002,fi,talo,house,A1,wecode-sample
-fi-003,fi,koira,dog,A1,wecode-sample
-fi-004,fi,vesi,water,A1,wecode-sample
-fi-005,fi,leipä,bread,A1,wecode-sample
-fi-006,fi,juna,train,A1,wecode-sample
-fi-007,fi,ystävä,friend,A1,wecode-sample
-fi-008,fi,lumi,snow,A1,wecode-sample
-fi-009,fi,järvi,lake,A1,wecode-sample
-fi-010,fi,kiitos,thank you,A1,wecode-sample
-fi-011,fi,huomenna,tomorrow,A1,wecode-sample
-fi-012,fi,kaupunki,city,A1,wecode-sample
-fi-013,fi,kirjasto,library,A2,wecode-sample
-fi-014,fi,sairaala,hospital,A2,wecode-sample
-fi-015,fi,kuusi,six,A1,wecode-sample
-fi-016,fi,kuusi,spruce,A2,wecode-sample
-fi-017,fi,kuitti,receipt,A2,wecode-sample
-fi-018,fi,ymmärtää,to understand,A2,wecode-sample
-fi-019,fi,lomake,form (to fill in),B1,wecode-sample
-fi-020,fi,ilmoittautua,to sign up,B1,wecode-sample
+id,language,text,translation,partOfSpeech,level,source
+fi-001,fi,kirja,book,noun,A1,wecode-sample
+fi-002,fi,talo,house,noun,A1,wecode-sample
+fi-003,fi,koira,dog,noun,A1,wecode-sample
+fi-004,fi,vesi,water,noun,A1,wecode-sample
+fi-005,fi,leipä,bread,noun,A1,wecode-sample
+fi-006,fi,juna,train,noun,A1,wecode-sample
+fi-007,fi,ystävä,friend,noun,A1,wecode-sample
+fi-008,fi,lumi,snow,noun,A1,wecode-sample
+fi-009,fi,järvi,lake,noun,A1,wecode-sample
+fi-010,fi,kiitos,thank you,expression,A1,wecode-sample
+fi-011,fi,huomenna,tomorrow,adverb,A1,wecode-sample
+fi-012,fi,kaupunki,city,noun,A1,wecode-sample
+fi-013,fi,kirjasto,library,noun,A2,wecode-sample
+fi-014,fi,sairaala,hospital,noun,A2,wecode-sample
+fi-015,fi,kuusi,six,number,A1,wecode-sample
+fi-016,fi,kuusi,spruce,noun,A2,wecode-sample
+fi-017,fi,kuitti,receipt,noun,A2,wecode-sample
+fi-018,fi,ymmärtää,to understand,verb,A2,wecode-sample
+fi-019,fi,lomake,form (to fill in),noun,B1,wecode-sample
+fi-020,fi,ilmoittautua,to sign up,verb,B1,wecode-sample
