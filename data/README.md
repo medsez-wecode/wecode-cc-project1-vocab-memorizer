@@ -10,6 +10,7 @@ The 20 words for the first version (Finnish → English).
 | language | Language of the word (two-letter code) | fi |
 | text | The word as the learner sees it | kirja |
 | translation | The meaning in English | book |
+| partOfSpeech | noun, verb, adverb, number or expression. The card shows it, for example "FINNISH · NOUN". | noun |
 | level | Our own estimate of the level (A1–C2) | A1 |
 | source | Where the word comes from | wecode-sample |
 
