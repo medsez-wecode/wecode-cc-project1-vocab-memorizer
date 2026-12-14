@@ -8,7 +8,7 @@ We build it step by step. Every step is a small GitHub issue that one Pull Reque
 
 ## How we work
 
-1. Pick an open issue from the current milestone. Start with the lowest number whose **Depends on** items are done.
+1. Pick an open issue from the current milestone that is **not blocked**: everything under **Blocked by** (in the issue's **Relationships** box) is closed. [Show only the ready issues](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues?q=is%3Aissue%20is%3Aopen%20-is%3Ablocked). The [roadmap](docs/roadmap.md#what-comes-first) shows the order as a diagram.
 2. Assign it to yourself and move it to **In progress** on the project board (repo → *Projects* tab).
 3. Make the change on a branch and open **one Pull Request** that closes the issue.
 4. Someone else reviews it. When it is merged, the issue is **Done**.
