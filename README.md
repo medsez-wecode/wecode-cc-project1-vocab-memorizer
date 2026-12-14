@@ -41,7 +41,19 @@ When M3 is done, the first version is finished. See [docs/roadmap.md](docs/roadm
 
 ## Run the app
 
-Coming soon: the setup issues M2-01 (web app) and M2-02 (API) add the commands here.
+Coming soon: the setup issue M2-01 (web app) adds the commands here.
+
+### Run the API
+
+You need [Node.js](https://nodejs.org/).
+
+```bash
+cd api
+npm install
+npm run dev
+```
+
+Open http://localhost:3000/api/health. It shows `{"ok":true}`. The server restarts when you save a file. Stop it with `Ctrl+C`.
 
 ## Docs
 
