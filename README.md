@@ -54,6 +54,28 @@ npm run dev
 ```
 
 Open http://localhost:3000/api/health. It shows `{"ok":true}`. The server restarts when you save a file. Stop it with `Ctrl+C`.
+## Run the web app
+
+Install Node.js 24 LTS with npm.
+
+Check your Node.js version:
+
+```bash
+node -v
+```
+
+From the repository root, run:
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+You should see the Vocab Memorizer title.
+
+Press Ctrl+C in the terminal to stop the development server.
 
 ## Docs
 
