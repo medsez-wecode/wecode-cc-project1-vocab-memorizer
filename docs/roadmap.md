@@ -8,29 +8,27 @@ Some issues need another issue to be finished first. An arrow means: **finish th
 
 ```mermaid
 flowchart LR
-  subgraph M2["M2 · Skeleton"]
-    M201["M2-01 Web app"]
-    M202["M2-02 API and health check"]
-    M203["M2-03 Progress rule"]
-    M204["M2-04 Choose the storage"]
-    M205["M2-05 Load the sample words"]
-    M206["M2-06 API: list all words"]
-    M207["M2-07 App frame and design tokens"]
-    M208["M2-08 Collection screen"]
-  end
-  subgraph M3["M3 · Learn loop"]
-    M301["M3-01 Save and read ratings"]
-    M302["M3-02 Practice order rule"]
-    M303["M3-03 Reset command"]
-    M304["M3-04 API: practice list"]
-    M305["M3-05 API: save and read ratings"]
-    M306["M3-06 API: progress"]
-    M307["M3-07 Start screen and practice card"]
-    M308["M3-08 Rating buttons"]
-    M309["M3-09 Cards collection with progress"]
-    M310["M3-10 Work like an app (PWA)"]
-    M311["M3-11 Demo day"]
-  end
+  classDef m2 fill:#E2E7FF,stroke:#005BAD,color:#1B1B1F
+  classDef m3 fill:#FFE8DF,stroke:#E07A5F,color:#1B1B1F
+  M201["M2-01 Web app"]:::m2
+  M202["M2-02 API and health check"]:::m2
+  M203["M2-03 Progress rule"]:::m2
+  M204["M2-04 Choose the storage"]:::m2
+  M205["M2-05 Load the sample words"]:::m2
+  M206["M2-06 API: list all words"]:::m2
+  M207["M2-07 App frame and design tokens"]:::m2
+  M208["M2-08 Collection screen"]:::m2
+  M301["M3-01 Save and read ratings"]:::m3
+  M302["M3-02 Practice order rule"]:::m3
+  M303["M3-03 Reset command"]:::m3
+  M304["M3-04 API: practice list"]:::m3
+  M305["M3-05 API: save and read ratings"]:::m3
+  M306["M3-06 API: progress"]:::m3
+  M307["M3-07 Start screen and practice card"]:::m3
+  M308["M3-08 Rating buttons"]:::m3
+  M309["M3-09 Cards collection with progress"]:::m3
+  M310["M3-10 Work like an app (PWA)"]:::m3
+  M311["M3-11 Demo day"]:::m3
   M202 --> M203
   M202 --> M204
   M204 --> M205
@@ -61,7 +59,7 @@ flowchart LR
   M310 --> M311
 ```
 
-Demo day needs **all** other M3 issues. The diagram shows only the last arrows, so it stays readable.
+Blue boxes are **M2 · Skeleton**, orange boxes are **M3 · Learn loop**. Demo day needs **all** other M3 issues; the diagram shows only the last arrows, so it stays readable.
 
 **On GitHub:** every issue page has a **Relationships** box. **Blocked by** lists the issues that must be closed first. In the issue list, these issues have a red **Blocked** mark. An issue is **ready** when everything under **Blocked by** is closed.
 
