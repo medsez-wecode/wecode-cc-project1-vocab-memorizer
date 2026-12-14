@@ -1,0 +1,16 @@
+{
+  "name": "storage-spike",
+  "private": true,
+  "description": "M2-04 experiment: save and read one rating with a JSON file, JSON Lines and SQLite",
+  "type": "module",
+  "scripts": {
+    "json": "node json-spike.mjs save && node json-spike.mjs read",
+    "jsonl": "node jsonl-spike.mjs save && node jsonl-spike.mjs save && node jsonl-spike.mjs read",
+    "sqlite": "node sqlite-spike.mjs save && node sqlite-spike.mjs read",
+    "race": "node race.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('tmp',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  }
+}
