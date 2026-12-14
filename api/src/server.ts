@@ -1,12 +1,8 @@
-import express, { type Express, type Request, type Response } from 'express';
+import { app } from './app';
 
-const app: Express = express();
 const port = 3000;
 
-app.get('/api/health', (req: Request, res: Response) => {
-  res.json({ ok: true });
-});
-
+// Start the server: listen for requests on the port.
 app.listen(port, () => {
   console.log(`API listening on http://localhost:${port}`);
 });
