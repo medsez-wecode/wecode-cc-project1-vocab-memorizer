@@ -17,6 +17,6 @@ If we change our mind later, we keep the old ADR, mark it **Superseded** and lin
 | ADR | Topic | Status |
 |---|---|---|
 | [ADR-001](ADR-001-platform-and-stack.md) | Platform and technology stack | Accepted |
-| ADR-002 | Storage: JSON file or SQLite | Open: issue **M2-04** |
+| [ADR-002](ADR-002-storage.md) | Storage: JSON Lines for ratings, a JSON file for words | Proposed |
 
 > Good question for every ADR: *What would have to change for us to reconsider this decision?*
