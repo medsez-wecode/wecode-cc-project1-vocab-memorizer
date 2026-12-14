@@ -39,6 +39,21 @@ Use the code in your branch name, e.g. `m2-01-web-app`.
 
 When M3 is done, the first version is finished. See [docs/roadmap.md](docs/roadmap.md).
 
+## Run the app
+
+Coming soon: the setup issue M2-01 (web app) adds the commands here.
+
+### Run the API
+
+You need [Node.js](https://nodejs.org/).
+
+```bash
+cd api
+npm install
+npm run dev
+```
+
+Open http://localhost:3000/api/health. It shows `{"ok":true}`. The server restarts when you save a file. Stop it with `Ctrl+C`.
 ## Run the web app
 
 Install Node.js 24 LTS with npm.
