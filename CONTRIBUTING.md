@@ -8,7 +8,7 @@ Every issue is small enough to finish with **one PR**. If it feels too big, ask 
 
 - Take **one issue at a time**. When your PR is merged, pick the next one.
 - Try a **different area** each time: frontend, backend or database (see the labels). Nobody owns a whole area.
-- Start with an issue whose **Depends on** items are done. Issues labelled **good first issue** are a good start.
+- Start with an issue that is **not blocked**. On the issue page, the **Relationships** box lists the issues it is **Blocked by**: all of them must be closed. [Show only the ready issues](https://github.com/medsez-wecode/wecode-cc-project1-vocab-memorizer/issues?q=is%3Aissue%20is%3Aopen%20-is%3Ablocked). The [roadmap](docs/roadmap.md#what-comes-first) shows the whole order. Issues labelled **good first issue** are a good start.
 
 ## Before you start
 
@@ -48,7 +48,7 @@ If you cannot explain a line, simplify it, or ask for help in the issue before y
 
 - Read the issue's **Done when** list first, then the changes.
 - Ask "why?" freely. Be kind and specific.
-- Never push directly to `main`.
+- Nobody can push directly to `main`. GitHub accepts changes to `main` only through a PR with **1 approval**.
 
 ## Rules
 
