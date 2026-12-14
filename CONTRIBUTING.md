@@ -28,10 +28,9 @@ git push -u origin m2-01-web-app
 ```
 
 1. Open a Pull Request to `main`.
-2. Write `Closes #8` in the PR description (use the GitHub number of the issue). The issue closes automatically when the PR is merged.
-3. Move the issue to **In review** on the board.
-4. Someone else reviews it.
-5. When the review is approved, merge it with **Squash and merge**.
+2. Write `Closes #8` in the PR description (use the GitHub number of the issue). The issue closes automatically when the PR is merged, and its card moves to **Done** on the board.
+3. Someone else reviews it. Until the merge, the card stays in **In progress**.
+4. When the review is approved, merge it with **Squash and merge**.
 
 ## Defend your work
 
