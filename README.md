@@ -39,9 +39,28 @@ Use the code in your branch name, e.g. `m2-01-web-app`.
 
 When M3 is done, the first version is finished. See [docs/roadmap.md](docs/roadmap.md).
 
-## Run the app
+## Run the web app
 
-Coming soon: the setup issues M2-01 (web app) and M2-02 (API) add the commands here.
+Install Node.js 24 LTS with npm.
+
+Check your Node.js version:
+
+```bash
+node -v
+```
+
+From the repository root, run:
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+You should see the Vocab Memorizer title.
+
+Press Ctrl+C in the terminal to stop the development server.
 
 ## Docs
 
